@@ -1,6 +1,6 @@
 # Conversor Local de Imagens
 
-[Baixar o Conversor 1.5.1 para Windows x64](https://github.com/udeedu/conversor-atualizacoes/releases/download/v1.5.1/Conversor-1.5.1-Windows-x64.zip) · [Ver versões](https://github.com/udeedu/conversor-atualizacoes/releases)
+[Baixar o Conversor 1.5.2 para Windows x64](https://github.com/udeedu/conversor-atualizacoes/releases/download/v1.5.2/Conversor-1.5.2-Windows-x64.zip) · [Ver versões](https://github.com/udeedu/conversor-atualizacoes/releases)
 
 Extraia o ZIP completo em uma pasta com permissão de gravação. Abra **AbrirConversor.vbs**. As imagens são processadas no computador e a conversão funciona mesmo sem internet.
 
